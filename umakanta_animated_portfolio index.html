@@ -1,0 +1,1518 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umakanta Naik — Professional Freelancer | UTHDIGIO Portfolio</title>
+  <meta name="description" content="Umakanta Naik — Professional Freelancer • UTHDIGIO. HR Professional, AI Tools Specialist, Digital Marketing Consultant, Presentation & Brand Designer, and Published Author." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter, Plus Jakarta Sans, Caveat (Editorial Script), JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#070709',
+            surface: '#0F1015',
+            surfaceAlt: '#161821',
+            gold: '#E5B84B',
+            goldLight: '#F6D77E',
+            coral: '#E64848',
+            cream: '#F5F2EB',
+            cyanaccent: '#38BDF8'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            script: ['Caveat', 'cursive'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      background-color: #070709;
+      color: #F5F2EB;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #070709;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #272935;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #E5B84B;
+    }
+
+    /* Subtle Ambient Grid */
+    .bg-luxury-grid {
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(229, 184, 75, 0.08) 0%, transparent 42%),
+        radial-gradient(circle at 85% 28%, rgba(230, 72, 72, 0.06) 0%, transparent 38%),
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    /* Typewriter Blinking Cursor */
+    .type-cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1.05em;
+      background-color: #E5B84B;
+      margin-left: 4px;
+      vertical-align: text-bottom;
+      animation: blinkCursor 0.85s steps(2, start) infinite;
+    }
+    @keyframes blinkCursor {
+      to { visibility: hidden; }
+    }
+
+    /* 3D Console Card Tilt */
+    .console-stage {
+      perspective: 1200px;
+    }
+    .console-card {
+      transform-style: preserve-3d;
+      transition: transform 0.25s ease-out, box-shadow 0.3s ease;
+    }
+
+    /* Swinging VIP Executive Pass */
+    .vip-pendulum {
+      transform-origin: top center;
+      animation: swingPendulum 5.5s ease-in-out infinite;
+    }
+    @keyframes swingPendulum {
+      0%, 100% { transform: rotate(-1.6deg); }
+      50% { transform: rotate(1.6deg); }
+    }
+
+    /* Infinite Flowing Marquee Strips */
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: scrollMarquee 26s linear infinite;
+    }
+    .marquee-wrap:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    @keyframes scrollMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Spotlight Glow Cards */
+    .spotlight-card {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(165deg, rgba(22, 24, 33, 0.92), rgba(12, 13, 18, 0.98));
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .spotlight-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(229, 184, 75, 0.14), transparent 65%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+    }
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+    .spotlight-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(229, 184, 75, 0.45);
+    }
+
+    /* Optional UD Energy Intro Modal (Hidden by Default — Zero Blocking) */
+    #udIntroModal {
+      background: radial-gradient(circle at 50% 45%, #081838 0%, #040c1f 68%, #020612 100%);
+    }
+    .ud-emblem-glow {
+      filter: drop-shadow(0 0 24px rgba(56, 189, 248, 0.6));
+      animation: emblemPulse 2.4s ease-in-out infinite alternate;
+    }
+    @keyframes emblemPulse {
+      0% { transform: scale(0.97); filter: drop-shadow(0 0 18px rgba(56, 189, 248, 0.45)); }
+      100% { transform: scale(1.03); filter: drop-shadow(0 0 32px rgba(56, 189, 248, 0.8)); }
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-cream font-sans antialiased selection:bg-gold selection:text-obsidian bg-luxury-grid">
+
+  <!-- Subtle Fluid Cursor / Touch Trail Canvas -->
+  <canvas id="splashCanvas" class="fixed inset-0 pointer-events-none z-30" aria-hidden="true"></canvas>
+
+  <!-- Toast Feedback Banner -->
+  <div id="toastBanner" role="status" aria-live="polite" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2.5 px-4 py-2.5 rounded-full bg-surfaceAlt/95 border border-gold/50 text-cream text-xs font-medium shadow-2xl backdrop-blur-md">
+    <span class="w-2 h-2 rounded-full bg-gold"></span>
+    <span id="toastText">Copied to clipboard</span>
+  </div>
+
+  <!-- Floating Stop Reel Pill (Visible Only During Auto-Scroll Video Reel Mode) -->
+  <button id="stopReelPill" type="button" class="fixed bottom-6 right-5 z-50 hidden items-center gap-2 px-4 py-2.5 rounded-full bg-coral text-white font-display font-bold text-xs uppercase tracking-wider shadow-2xl border border-white/20 hover:opacity-95 transition-all">
+    <span class="w-2.5 h-2.5 rounded-sm bg-white animate-pulse"></span>
+    <span>Stop Reel</span>
+  </button>
+
+  <!-- Optional UD Energy Intro Modal (Hidden by Default — Opens Only When User Taps "Play UD Intro") -->
+  <div id="udIntroModal" class="fixed inset-0 z-50 hidden flex-col items-center justify-center px-6 text-center overflow-hidden">
+    <canvas id="introEnergyCanvas" class="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true"></canvas>
+
+    <div class="relative z-10 flex flex-col items-center max-w-md">
+      <!-- Pure SVG UD Geometric Pixel-Sweep Monogram -->
+      <div class="ud-emblem-glow mb-4">
+        <svg class="w-36 h-28 sm:w-44 sm:h-32 overflow-visible" viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="udBlueGrad" x1="25" y1="30" x2="95" y2="125" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#2563EB"/>
+              <stop offset="100%" stop-color="#1D4ED8"/>
+            </linearGradient>
+            <linearGradient id="udCyanGrad" x1="75" y1="30" x2="175" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#38BDF8"/>
+              <stop offset="55%" stop-color="#0EA5E9"/>
+              <stop offset="100%" stop-color="#22D3EE"/>
+            </linearGradient>
+            <linearGradient id="lightSweepGrad" x1="15" y1="95" x2="195" y2="35" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+              <stop offset="45%" stop-color="#E0F2FE" stop-opacity="0.95"/>
+              <stop offset="65%" stop-color="#FFFFFF" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path d="M36 36V82C36 105.196 54.804 124 78 124H92V104H78C65.8497 104 56 94.1503 56 82V36H36Z" fill="url(#udBlueGrad)"/>
+          <path d="M68 36V78C68 85.732 74.268 92 82 92H92V36H68Z" fill="#3B82F6" fill-opacity="0.85"/>
+          <path d="M96 34H122C149.614 34 172 56.3858 172 84C172 111.614 149.614 134 122 134H96V112H122C137.464 112 150 99.464 150 84C150 68.536 137.464 56 122 56H96V34Z" fill="url(#udCyanGrad)"/>
+          <path d="M22 92C68 106 126 78 176 34" stroke="url(#lightSweepGrad)" stroke-width="5.5" stroke-linecap="round"/>
+          <rect x="148" y="20" width="9" height="9" rx="1.5" fill="#38BDF8"/>
+          <rect x="163" y="12" width="11" height="11" rx="2" fill="#22D3EE"/>
+          <rect x="179" y="24" width="8" height="8" rx="1.5" fill="#7DD3FC"/>
+          <rect x="165" y="30" width="7" height="7" rx="1" fill="#0EA5E9"/>
+          <rect x="184" y="8" width="6" height="6" rx="1" fill="#BAE6FD"/>
+        </svg>
+      </div>
+
+      <h2 class="font-display text-4xl sm:text-5xl font-extrabold tracking-tight leading-none">
+        <span class="text-white">UTH</span><span class="text-cyanaccent">DIGIO</span>
+      </h2>
+      <p class="mt-2 font-mono text-xs tracking-[0.35em] text-cyanaccent uppercase">
+        PROFESSIONAL FREELANCER
+      </p>
+
+      <button id="closeIntroModalBtn" type="button" class="mt-8 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-cyanaccent text-obsidian font-display font-bold text-xs uppercase tracking-wider shadow-lg hover:bg-white transition-all">
+        <span>Back to Portfolio</span>
+        <span>&rarr;</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header id="mainHeader" class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-xl border-b border-white/10 transition-transform duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- Brand Wordmark -->
+      <a href="#home" class="flex items-center gap-2 group shrink-0">
+        <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-cream">UMAKANTA</span>
+        <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-gold">NAIK</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-6 text-xs font-mono uppercase tracking-wider text-slate-300">
+        <a href="#home" class="hover:text-gold transition-colors">Home</a>
+        <a href="#about" class="hover:text-gold transition-colors">About</a>
+        <a href="#services" class="hover:text-gold transition-colors">Services</a>
+        <a href="#projects" class="hover:text-gold transition-colors">Projects (09)</a>
+        <a href="#credentials" class="hover:text-gold transition-colors">Credentials</a>
+        <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
+      </nav>
+
+      <!-- Action Controls (Desktop & Mobile) -->
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <!-- Optional Play UD Intro Button -->
+        <button id="openIntroBtn" type="button" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-[11px] font-mono text-cyanaccent transition-all" title="Play UD Energy Animation">
+          <span>&#10022; Play UD Intro</span>
+        </button>
+
+        <!-- Auto-Scroll Video Reel Mode Button -->
+        <button id="startReelBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-surfaceAlt hover:bg-white/10 border border-gold/30 text-[11px] font-mono text-goldLight transition-all" title="Auto-scroll smoothly for screen recording">
+          <span>&#9654; Video Reel</span>
+        </button>
+
+        <!-- Direct Gold Hire Me WhatsApp CTA -->
+        <a href="https://wa.me/917894901310?text=Hi%20Umakanta%2C%20I%20visited%20your%20UTHDIGIO%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl bg-gold hover:bg-goldLight text-obsidian font-display font-bold text-xs sm:text-sm shadow-lg shadow-gold/20 transition-all">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.457 3.473 1.328 4.988L2 22l5.184-1.359a9.927 9.927 0 004.847 1.258h.004c5.512 0 9.965-4.453 9.965-9.969A9.93 9.93 0 0019.08 4.92 9.903 9.903 0 0012.031 2zm5.816 14.273c-.246.691-1.434 1.32-1.988 1.402-.508.074-1.152.105-1.859-.117-.43-.137-.98-.32-1.684-.625-2.961-1.277-4.895-4.258-5.043-4.457-.148-.195-1.203-1.602-1.203-3.055 0-1.453.762-2.168 1.031-2.465.27-.297.59-.371.785-.371.195 0 .391.004.562.012.18.008.422-.07.66.504.246.59.836 2.043.91 2.191.074.148.125.32.023.516-.098.199-.148.32-.297.492-.148.172-.312.383-.445.516-.148.148-.305.309-.133.605.176.297.777 1.281 1.668 2.074 1.148 1.023 2.113 1.34 2.41 1.488.297.148.469.125.641-.074.172-.195.738-.863.938-1.16.195-.297.391-.246.66-.148.27.098 1.719.812 2.016.961.297.148.492.223.562.348.074.121.074.711-.172 1.402z"/>
+          </svg>
+          <span>Hire Me</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobileMenuBtn" type="button" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 rounded-xl bg-surfaceAlt border border-white/10 text-cream hover:border-gold/40">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Down Drawer -->
+    <div id="mobileDrawer" class="hidden lg:hidden bg-surface border-b border-white/10 px-4 pt-3 pb-5 space-y-2">
+      <a href="#home" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-white/5 text-sm font-medium text-cream">Home</a>
+      <a href="#about" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-white/5 text-sm font-medium text-cream">About &amp; Executive Pass</a>
+      <a href="#services" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-white/5 text-sm font-medium text-cream">Services &amp; Capabilities</a>
+      <a href="#projects" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-white/5 text-sm font-medium text-cream">Featured Work (01&ndash;09)</a>
+      <a href="#credentials" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-white/5 text-sm font-medium text-cream">Process &amp; Certifications</a>
+      <a href="#contact" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-white/5 text-sm font-medium text-cream">Contact &amp; Project Brief</a>
+      <div class="pt-2 border-t border-white/10 flex items-center gap-2">
+        <button id="mobileIntroBtn" type="button" class="w-full py-2.5 px-3 rounded-xl bg-white/5 border border-cyanaccent/30 text-xs font-mono text-cyanaccent text-center">
+          &#10022; Play UD Intro Animation
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- FIRST PAGE / HERO SECTION -->
+  <main>
+    <section id="home" class="relative pt-8 pb-16 sm:pt-14 sm:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Editorial Column (7 cols on PC) -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Eyebrow Badge -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-gold/35 bg-gold/10 text-gold font-mono text-[11px] sm:text-xs font-semibold tracking-[0.16em] uppercase">
+            <span class="w-2 h-2 rounded-full bg-gold"></span>
+            &mdash; PROFESSIONAL FREELANCER &bull; UTHDIGIO
+          </div>
+
+          <!-- Primary Name Headline -->
+          <div class="space-y-2">
+            <h1 class="font-display font-extrabold text-4xl sm:text-6xl xl:text-7xl tracking-tight text-cream leading-[1.03]">
+              UMAKANTA NAIK
+            </h1>
+            <!-- Editorial Script Subheading -->
+            <p class="font-script text-3xl sm:text-5xl font-bold text-coral leading-tight pt-1">
+              Strategy, Design &amp; Growth Execution
+            </p>
+          </div>
+
+          <!-- Dynamic Cycling Role Line -->
+          <div class="flex items-center gap-2 font-mono text-xs sm:text-sm text-goldLight bg-surface/90 border border-white/10 rounded-xl px-4 py-2.5 w-fit max-w-full">
+            <span class="text-slate-400">FOCUS //</span>
+            <span id="typewriterText" class="font-semibold">HR &amp; AI Workflow Specialist</span><span class="type-cursor" aria-hidden="true"></span>
+          </div>
+
+          <!-- Exact Positioning Bio Paragraph -->
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            HR Professional, AI Tools Specialist, Digital Marketing Consultant, Presentation &amp; Brand Designer, and Published Author&mdash;delivering high-converting paid campaigns, executive pitch decks, and scalable brand systems.
+          </p>
+
+          <!-- Primary Direct Action Buttons -->
+          <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 pt-1">
+            <!-- WhatsApp Direct -->
+            <a href="https://wa.me/917894901310?text=Hi%20Umakanta%20(Professional%20Freelancer%20%E2%80%A2%20UTHDIGIO)%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-gold hover:bg-goldLight text-obsidian font-display font-bold text-sm sm:text-base shadow-xl shadow-gold/20 transition-all">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.457 3.473 1.328 4.988L2 22l5.184-1.359a9.927 9.927 0 004.847 1.258h.004c5.512 0 9.965-4.453 9.965-9.969A9.93 9.93 0 0019.08 4.92 9.903 9.903 0 0012.031 2zm5.816 14.273c-.246.691-1.434 1.32-1.988 1.402-.508.074-1.152.105-1.859-.117-.43-.137-.98-.32-1.684-.625-2.961-1.277-4.895-4.258-5.043-4.457-.148-.195-1.203-1.602-1.203-3.055 0-1.453.762-2.168 1.031-2.465.27-.297.59-.371.785-.371.195 0 .391.004.562.012.18.008.422-.07.66.504.246.59.836 2.043.91 2.191.074.148.125.32.023.516-.098.199-.148.32-.297.492-.148.172-.312.383-.445.516-.148.148-.305.309-.133.605.176.297.777 1.281 1.668 2.074 1.148 1.023 2.113 1.34 2.41 1.488.297.148.469.125.641-.074.172-.195.738-.863.938-1.16.195-.297.391-.246.66-.148.27.098 1.719.812 2.016.961.297.148.492.223.562.348.074.121.074.711-.172 1.402z"/>
+              </svg>
+              <span>Chat on WhatsApp</span>
+            </a>
+
+            <!-- Google Drive 30+ Proof Vault -->
+            <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-surfaceAlt hover:bg-white/10 border border-gold/40 text-cream font-display font-semibold text-sm sm:text-base transition-all">
+              <span>Google Drive 30+ Proof Vault</span>
+              <span class="text-gold">&nearr;</span>
+            </a>
+
+            <!-- LinkedIn Profile -->
+            <a href="https://www.linkedin.com/in/umakanta-naik-120462332" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-surface hover:bg-white/10 border border-white/15 text-cream font-display font-semibold text-sm sm:text-base transition-all">
+              <span class="px-1.5 py-0.5 rounded bg-white text-obsidian font-extrabold text-xs">in</span>
+              <span>LinkedIn Profile</span>
+            </a>
+          </div>
+
+          <!-- Quick Copy Vault Link Bar -->
+          <div class="pt-1 flex flex-wrap items-center gap-3 text-xs font-mono text-slate-400">
+            <span class="inline-flex items-center gap-1.5 text-emerald-400">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              AVAILABLE FOR PROJECTS &amp; RETAINERS
+            </span>
+            <span class="hidden sm:inline">&bull;</span>
+            <button id="copyVaultBtn" type="button" class="inline-flex items-center gap-1.5 text-gold hover:text-goldLight underline underline-offset-4">
+              <span>Copy Drive Vault URL</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Interactive 3D Display Console Card (Pure CSS/SVG — Zero External Images) -->
+        <div class="lg:col-span-5 console-stage">
+          <div id="heroConsoleCard" class="console-card rounded-3xl bg-gradient-to-b from-surfaceAlt to-surface border border-gold/30 p-5 sm:p-6 shadow-2xl">
+            <!-- Top Console Window Bar -->
+            <div class="flex items-center justify-between pb-4 mb-4 border-b border-white/10">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-coral"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                <span class="ml-2 font-mono text-[11px] text-slate-400">uthdigio.studio // v2026</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-gold/15 text-gold font-mono text-[10px] font-semibold">VERIFIED WORK</span>
+            </div>
+
+            <!-- Pure SVG UD Brand Emblem Header inside Console -->
+            <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-obsidian/80 border border-white/10 mb-4">
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-600/20 to-cyan-500/20 border border-cyanaccent/40 flex items-center justify-center shrink-0">
+                <svg class="w-8 h-8" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M10 10V26C10 33.732 16.268 40 24 40H29V33H24C20.134 33 17 29.866 17 26V10H10Z" fill="#3B82F6"/>
+                  <path d="M31 10H39C47.8366 10 55 17.1634 55 26C55 34.8366 47.8366 42 39 42H31V35H39C43.9706 35 48 30.9706 48 26C48 21.0294 43.9706 17 39 17H31V10Z" fill="#38BDF8"/>
+                  <rect x="47" y="5" width="4" height="4" rx="1" fill="#22D3EE"/>
+                  <rect x="53" y="8" width="3.5" height="3.5" rx="0.8" fill="#7DD3FC"/>
+                </svg>
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-base text-cream tracking-tight">UTHDIGIO</div>
+                <div class="font-mono text-[11px] text-gold">Professional Freelancer &bull; Umakanta Naik</div>
+              </div>
+            </div>
+
+            <!-- Interactive Console Switcher Tabs -->
+            <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl bg-obsidian border border-white/10 mb-4" role="tablist">
+              <button type="button" data-console-tab="decks" class="console-tab-btn py-2 px-2 rounded-lg bg-gold text-obsidian font-display font-bold text-xs transition-all">
+                Pitch Decks
+              </button>
+              <button type="button" data-console-tab="vfx" class="console-tab-btn py-2 px-2 rounded-lg text-slate-300 hover:text-cream font-display font-semibold text-xs transition-all">
+                Video &amp; VFX
+              </button>
+              <button type="button" data-console-tab="hrai" class="console-tab-btn py-2 px-2 rounded-lg text-slate-300 hover:text-cream font-display font-semibold text-xs transition-all">
+                HR &amp; AI
+              </button>
+            </div>
+
+            <!-- Dynamic Tab Display Screen -->
+            <div id="consoleScreenBody" class="rounded-2xl bg-obsidian/90 border border-white/10 p-4 space-y-3 min-h-[172px]">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[11px] text-gold uppercase tracking-wider">DECK ARCHIVE // 30+ DELIVERED</span>
+                <span class="font-mono text-[11px] text-slate-400">16:9 HD</span>
+              </div>
+              <h3 class="font-display font-bold text-lg text-cream">Executive Strategy &amp; Investor Pitch Decks</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                High-impact presentations crafted in PowerPoint &amp; Gamma&mdash;including <span class="text-goldLight font-medium">Eastern Green Growth (VBYLD 2027)</span>, <span class="text-goldLight font-medium">The Samsung Saga</span>, and <span class="text-goldLight font-medium">AI &amp; Sustainability</span>.
+              </p>
+              <div class="pt-1 flex items-center justify-between text-[11px] font-mono">
+                <span class="text-emerald-400">&#10003; Ready in Google Drive Vault</span>
+                <a href="#projects" class="text-gold hover:underline">Explore All &rarr;</a>
+              </div>
+            </div>
+
+            <!-- Bottom Console Monitor Stand Accent -->
+            <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-slate-400">
+              <span>ODISHA, INDIA &bull; GLOBAL REMOTE</span>
+              <span class="text-cream">+91 7894901310</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VOLUME METRICS STRIP (Star-Free) -->
+      <div class="mt-14 sm:mt-16 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
+        <div class="rounded-2xl bg-surface/90 border border-gold/25 p-5 sm:p-6">
+          <div class="font-display font-extrabold text-3xl sm:text-4xl text-gold">30+</div>
+          <div class="mt-1 font-display font-bold text-sm sm:text-base text-cream">Executive Pitch Decks</div>
+          <div class="mt-0.5 text-xs text-slate-400">Strategy, VBYLD &amp; Brand Presentations</div>
+        </div>
+        <div class="rounded-2xl bg-surface/90 border border-gold/25 p-5 sm:p-6">
+          <div class="font-display font-extrabold text-3xl sm:text-4xl text-gold">30+</div>
+          <div class="mt-1 font-display font-bold text-sm sm:text-base text-cream">Ad &amp; AI Visuals</div>
+          <div class="mt-0.5 text-xs text-slate-400">Meta Commercials, 3D VFX &amp; Posters</div>
+        </div>
+        <div class="rounded-2xl bg-surface/90 border border-gold/25 p-5 sm:p-6">
+          <div class="font-display font-extrabold text-3xl sm:text-4xl text-gold">180+</div>
+          <div class="mt-1 font-display font-bold text-sm sm:text-base text-cream">Companies Reached</div>
+          <div class="mt-0.5 text-xs text-slate-400">High-Velocity Outreach in 6 Days</div>
+        </div>
+        <div class="rounded-2xl bg-surface/90 border border-gold/25 p-5 sm:p-6">
+          <div class="font-display font-extrabold text-3xl sm:text-4xl text-gold">2</div>
+          <div class="mt-1 font-display font-bold text-sm sm:text-base text-cream">Published Books</div>
+          <div class="mt-0.5 text-xs text-slate-400">Personal Mastery &amp; Mindset Titles</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFINITE FLOWING SERVICE STRIP -->
+    <div class="marquee-wrap border-y border-gold/20 bg-surface/80 py-3.5 overflow-hidden select-none" aria-hidden="true">
+      <div class="marquee-track flex items-center gap-8 font-display font-extrabold text-sm sm:text-base tracking-widest uppercase text-goldLight">
+        <span>PITCH DECK ARCHITECTURE</span><span class="text-coral">&bull;</span>
+        <span>AI WORKFLOW AUTOMATION</span><span class="text-coral">&bull;</span>
+        <span>META &amp; GOOGLE PAID CAMPAIGNS</span><span class="text-coral">&bull;</span>
+        <span>3D VFX &amp; PROMO REELS</span><span class="text-coral">&bull;</span>
+        <span>HR SYSTEMS &amp; TALENT STRATEGY</span><span class="text-coral">&bull;</span>
+        <span>BRAND IDENTITY SYSTEMS</span><span class="text-coral">&bull;</span>
+        <span>PITCH DECK ARCHITECTURE</span><span class="text-coral">&bull;</span>
+        <span>AI WORKFLOW AUTOMATION</span><span class="text-coral">&bull;</span>
+        <span>META &amp; GOOGLE PAID CAMPAIGNS</span><span class="text-coral">&bull;</span>
+        <span>3D VFX &amp; PROMO REELS</span><span class="text-coral">&bull;</span>
+        <span>HR SYSTEMS &amp; TALENT STRATEGY</span><span class="text-coral">&bull;</span>
+        <span>BRAND IDENTITY SYSTEMS</span><span class="text-coral">&bull;</span>
+      </div>
+    </div>
+
+    <!-- ABOUT & SWINGING VIP EXECUTIVE PASS SECTION -->
+    <section id="about" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Swinging VIP Executive Pass Card (5 cols) -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="vip-pendulum w-full max-w-sm">
+            <!-- Lanyard Clip -->
+            <div class="mx-auto w-14 h-5 rounded-t-xl bg-surfaceAlt border-x border-t border-gold/40 flex items-center justify-center">
+              <div class="w-6 h-1.5 rounded-full bg-gold"></div>
+            </div>
+            <!-- Executive Pass Body -->
+            <div class="rounded-3xl bg-gradient-to-b from-surfaceAlt via-surface to-obsidian border border-gold/40 p-6 shadow-2xl">
+              <div class="flex items-center justify-between border-b border-white/10 pb-3 mb-5">
+                <span class="font-mono text-[10px] tracking-widest text-gold uppercase">EXECUTIVE CREDENTIAL</span>
+                <span class="font-mono text-[10px] text-slate-400">ID // UD-01</span>
+              </div>
+
+              <!-- Pure SVG Monogram Crest -->
+              <div class="mx-auto w-24 h-24 rounded-2xl bg-obsidian border border-gold/35 flex flex-col items-center justify-center mb-4 shadow-inner">
+                <span class="font-display font-extrabold text-3xl text-gold tracking-tighter">UN</span>
+                <span class="font-mono text-[9px] tracking-[0.25em] text-slate-400 uppercase mt-0.5">UTHDIGIO</span>
+              </div>
+
+              <div class="text-center">
+                <h3 class="font-display font-extrabold text-2xl text-cream tracking-tight">UMAKANTA NAIK</h3>
+                <p class="text-xs font-mono uppercase tracking-widest text-gold mt-1">Professional Freelancer &bull; UTHDIGIO</p>
+                <p class="text-xs text-slate-300 mt-2 font-medium">HR &bull; AI &bull; Digital Marketing &bull; Design</p>
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-white/10 grid grid-cols-2 gap-2.5 text-center font-mono text-[10px]">
+                <div class="bg-white/5 rounded-xl py-2.5 px-2">
+                  <span class="text-slate-400 block">EDUCATION</span>
+                  <span class="text-cream font-bold">MBA (HR &amp; MKT)</span>
+                </div>
+                <div class="bg-white/5 rounded-xl py-2.5 px-2">
+                  <span class="text-slate-400 block">EXPERIENCE</span>
+                  <span class="text-goldLight font-bold">TATA STEEL HR INTERN</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Editorial Bio Narrative (7 cols) -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="font-mono text-xs uppercase tracking-[0.2em] text-gold">01 // EXECUTIVE PROFILE</div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-cream tracking-tight leading-tight">
+            Bridging <span class="text-gold">people strategy</span>, <span class="text-coral">AI workflows</span> &amp; high-converting brand design.
+          </h2>
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+            Operating as a <strong class="text-cream">Professional Freelancer &bull; UTHDIGIO</strong> alongside an MBA specialization in Human Resources &amp; Marketing at Global Institute of Management (BPUT, Bhubaneswar), I combine structured corporate research with rapid visual and digital execution.
+          </p>
+          <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
+            From conducting Employee Grievance Redressal Analysis during my HR internship at <strong class="text-cream">Tata Steel</strong> and leading campus event operations as Event Coordinator, to delivering 30+ executive pitch decks, high-converting Meta ad creatives, and two published books&mdash;every deliverable is built for measurable clarity and growth.
+          </p>
+
+          <!-- Highlight Pills -->
+          <div class="pt-2 grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="p-4 rounded-2xl bg-surface border border-white/10">
+              <div class="font-mono text-[11px] text-gold">CORPORATE HR</div>
+              <div class="font-display font-bold text-sm text-cream mt-1">Tata Steel HR Intern</div>
+              <div class="text-xs text-slate-400 mt-0.5">Grievance Redressal Analysis</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-surface border border-white/10">
+              <div class="font-mono text-[11px] text-gold">LEADERSHIP</div>
+              <div class="font-display font-bold text-sm text-cream mt-1">Event Coordinator</div>
+              <div class="text-xs text-slate-400 mt-0.5">180+ Companies Reached in 6 Days</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-surface border border-white/10">
+              <div class="font-mono text-[11px] text-gold">AUTHORSHIP</div>
+              <div class="font-display font-bold text-sm text-cream mt-1">2 Published Books</div>
+              <div class="text-xs text-slate-400 mt-0.5">Mindset &amp; Self-Mastery</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES & 6-CARD SPOTLIGHT GRID -->
+    <section id="services" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+      <div class="max-w-3xl mb-12">
+        <div class="font-mono text-xs uppercase tracking-[0.2em] text-gold mb-2">02 // CORE CAPABILITIES</div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-cream tracking-tight">
+          Six Pillars of Execution
+        </h2>
+        <p class="mt-3 text-slate-300 text-sm sm:text-base">
+          End-to-end freelance deliverables crafted for executives, educators, startups, and growing brands.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Service 01 -->
+        <div class="spotlight-card rounded-3xl border border-white/10 p-6 sm:p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-gold/15 text-gold font-mono text-xs font-bold">01</span>
+            <span class="font-mono text-[11px] text-slate-400">30+ DELIVERED</span>
+          </div>
+          <h3 class="font-display font-bold text-xl text-cream mb-2">Executive Pitch Decks</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Boardroom-ready PowerPoint and Gamma presentations engineered for investor pitches, national summits (VBYLD), corporate strategy, and keynote storytelling.
+          </p>
+        </div>
+
+        <!-- Service 02 -->
+        <div class="spotlight-card rounded-3xl border border-white/10 p-6 sm:p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-gold/15 text-gold font-mono text-xs font-bold">02</span>
+            <span class="font-mono text-[11px] text-slate-400">HIGH CTR</span>
+          </div>
+          <h3 class="font-display font-bold text-xl text-cream mb-2">Video &amp; 3D VFX Commercials</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Scroll-stopping 16s&ndash;30s paid social video commercials, kinetic typography reels, and 3D VFX event teasers optimized for Instagram, Facebook, and YouTube.
+          </p>
+        </div>
+
+        <!-- Service 03 -->
+        <div class="spotlight-card rounded-3xl border border-white/10 p-6 sm:p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-gold/15 text-gold font-mono text-xs font-bold">03</span>
+            <span class="font-mono text-[11px] text-slate-400">GOOGLE AI CERTIFIED</span>
+          </div>
+          <h3 class="font-display font-bold text-xl text-cream mb-2">AI Workflow Systems</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Prompt engineering, generative visual pipelines, AI-assisted content systems, and automated research workflows that multiply team output without sacrificing quality.
+          </p>
+        </div>
+
+        <!-- Service 04 -->
+        <div class="spotlight-card rounded-3xl border border-white/10 p-6 sm:p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-gold/15 text-gold font-mono text-xs font-bold">04</span>
+            <span class="font-mono text-[11px] text-slate-400">HRCI &amp; NPTEL</span>
+          </div>
+          <h3 class="font-display font-bold text-xl text-cream mb-2">HR &amp; Talent Operations</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Structured recruitment workflows, employee grievance analysis frameworks, onboarding playbooks, and AI-enabled talent acquisition strategies.
+          </p>
+        </div>
+
+        <!-- Service 05 -->
+        <div class="spotlight-card rounded-3xl border border-white/10 p-6 sm:p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-gold/15 text-gold font-mono text-xs font-bold">05</span>
+            <span class="font-mono text-[11px] text-slate-400">PERFORMANCE</span>
+          </div>
+          <h3 class="font-display font-bold text-xl text-cream mb-2">Digital Marketing Campaigns</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Full-funnel paid acquisition campaigns, audience targeting, high-velocity B2B outreach, and conversion-focused ad creative testing.
+          </p>
+        </div>
+
+        <!-- Service 06 -->
+        <div class="spotlight-card rounded-3xl border border-white/10 p-6 sm:p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-gold/15 text-gold font-mono text-xs font-bold">06</span>
+            <span class="font-mono text-[11px] text-slate-400">30+ CREATIVES</span>
+          </div>
+          <h3 class="font-display font-bold text-xl text-cream mb-2">Brand Identity &amp; Visual Systems</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Cohesive brand kits, minimalist framed poster series, editorial quote graphics, and visual guidelines built for lasting brand authority.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTERABLE 9-PROJECT SHOWCASE (01 TO 09) -->
+    <section id="projects" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="font-mono text-xs uppercase tracking-[0.2em] text-gold mb-2">03 // PROOF OF WORK</div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-cream tracking-tight">
+            Selected Projects (01 &ndash; 09)
+          </h2>
+          <p class="mt-2 text-slate-300 text-sm sm:text-base">
+            Tap any project to inspect live deliverables inside the <strong class="text-goldLight">Google Drive 30+ Proof Vault</strong>.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Portfolio Projects">
+          <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-xl bg-gold text-obsidian font-display font-bold text-xs transition-all">
+            All (09)
+          </button>
+          <button type="button" data-filter="presentations" class="filter-btn px-4 py-2 rounded-xl bg-surfaceAlt text-slate-300 hover:text-cream border border-white/10 font-display font-semibold text-xs transition-all">
+            Presentations
+          </button>
+          <button type="button" data-filter="video" class="filter-btn px-4 py-2 rounded-xl bg-surfaceAlt text-slate-300 hover:text-cream border border-white/10 font-display font-semibold text-xs transition-all">
+            Video &amp; VFX
+          </button>
+          <button type="button" data-filter="design" class="filter-btn px-4 py-2 rounded-xl bg-surfaceAlt text-slate-300 hover:text-cream border border-white/10 font-display font-semibold text-xs transition-all">
+            Design &amp; Branding
+          </button>
+          <button type="button" data-filter="books" class="filter-btn px-4 py-2 rounded-xl bg-surfaceAlt text-slate-300 hover:text-cream border border-white/10 font-display font-semibold text-xs transition-all">
+            Books
+          </button>
+        </div>
+      </div>
+
+      <!-- 9 Project Cards Grid -->
+      <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Project 01 -->
+        <article data-category="presentations" class="project-card spotlight-card rounded-3xl border border-white/10 p-6 flex flex-col justify-between">
+          <div>
+            <div class="rounded-2xl bg-gradient-to-br from-emerald-950 via-emerald-900/60 to-obsidian border border-emerald-500/30 p-5 mb-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-emerald-300 mb-3">
+                <span>PROJECT 01</span>
+                <span>PRESENTATION DECK</span>
+              </div>
+              <div class="font-display font-extrabold text-xl text-white">Eastern Green Growth</div>
+              <div class="text-xs text-emerald-200/80 mt-1">VBYLD 2027 National Vision Deck</div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-cream mb-2">Eastern Green Growth (VBYLD 2027 Deck)</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Strategic sustainability and regional economic growth presentation engineered for VBYLD 2027 with structured policy insights and data storytelling.
+            </p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/5 hover:bg-gold hover:text-obsidian border border-white/10 text-xs font-mono font-semibold text-goldLight transition-all">
+            <span>Inspect in Drive Proof Vault</span>
+            <span>&nearr;</span>
+          </a>
+        </article>
+
+        <!-- Project 02 -->
+        <article data-category="presentations" class="project-card spotlight-card rounded-3xl border border-white/10 p-6 flex flex-col justify-between">
+          <div>
+            <div class="rounded-2xl bg-gradient-to-br from-blue-950 via-indigo-900/60 to-obsidian border border-blue-500/30 p-5 mb-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-blue-300 mb-3">
+                <span>PROJECT 02</span>
+                <span>PRODUCT STRATEGY</span>
+              </div>
+              <div class="font-display font-extrabold text-xl text-white">The Samsung Saga</div>
+              <div class="text-xs text-blue-200/80 mt-1">Global Ecosystem &amp; Product Evolution</div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-cream mb-2">The Samsung Saga (Product Strategy Deck)</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Executive case study deck analyzing Samsung's innovation roadmap, market positioning, and competitive consumer electronics strategy.
+            </p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/5 hover:bg-gold hover:text-obsidian border border-white/10 text-xs font-mono font-semibold text-goldLight transition-all">
+            <span>Inspect in Drive Proof Vault</span>
+            <span>&nearr;</span>
+          </a>
+        </article>
+
+        <!-- Project 03 -->
+        <article data-category="presentations" class="project-card spotlight-card rounded-3xl border border-white/10 p-6 flex flex-col justify-between">
+          <div>
+            <div class="rounded-2xl bg-gradient-to-br from-cyan-950 via-teal-900/50 to-obsidian border border-cyan-500/30 p-5 mb-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-cyan-300 mb-3">
+                <span>PROJECT 03</span>
+                <span>AI &amp; ANALYTICS</span>
+              </div>
+              <div class="font-display font-extrabold text-xl text-white">AI, Analytics &amp; Sustainability</div>
+              <div class="text-xs text-cyan-200/80 mt-1">Enterprise Transformation Framework</div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-cream mb-2">Embracing AI, Data Analytics &amp; Sustainability</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Executive deck exploring how predictive analytics and artificial intelligence drive sustainable corporate operations and smarter resource decisions.
+            </p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/5 hover:bg-gold hover:text-obsidian border border-white/10 text-xs font-mono font-semibold text-goldLight transition-all">
+            <span>Inspect in Drive Proof Vault</span>
+            <span>&nearr;</span>
+          </a>
+        </article>
+
+        <!-- Project 04 -->
+        <article data-category="presentations" class="project-card spotlight-card rounded-3xl border border-white/10 p-6 flex flex-col justify-between">
+          <div>
+            <div class="rounded-2xl bg-gradient-to-br from-amber-950 via-yellow-900/40 to-obsidian border border-gold/30 p-5 mb-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-goldLight mb-3">
+                <span>PROJECT 04</span>
+                <span>GROWTH PLAYBOOK</span>
+              </div>
+              <div class="font-display font-extrabold text-xl text-white">Marketing Through The Digital Era</div>
+              <div class="text-xs text-amber-200/80 mt-1">Modern Funnel &amp; Omnichannel Strategy</div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-cream mb-2">Marketing Through The Digital Era</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Comprehensive digital marketing presentation detailing performance funnels, content velocity, customer retention, and modern brand positioning.
+            </p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/5 hover:bg-gold hover:text-obsidian border border-white/10 text-xs font-mono font-semibold text-goldLight transition-all">
+            <span>Inspect in Drive Proof Vault</span>
+            <span>&nearr;</span>
+          </a>
+        </article>
+
+        <!-- Project 05 -->
+        <article data-category="presentations" class="project-card spotlight-card rounded-3xl border border-white/10 p-6 flex flex-col justify-between">
+          <div>
+            <div class="rounded-2xl bg-gradient-to-br from-rose-950 via-red-900/40 to-obsidian border border-coral/30 p-5 mb-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-rose-300 mb-3">
+                <span>PROJECT 05</span>
+                <span>HR &amp; CULTURE</span>
+              </div>
+              <div class="font-display font-extrabold text-xl text-white">Power of Appreciation</div>
+              <div class="text-xs text-rose-200/80 mt-1">Workplace Culture &amp; Retention Deck</div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-cream mb-2">The Transformative Power of Appreciation</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Human-centric organizational leadership deck demonstrating how structured recognition elevates morale, psychological safety, and team productivity.
+            </p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/5 hover:bg-gold hover:text-obsidian border border-white/10 text-xs font-mono font-semibold text-goldLight transition-all">
+            <span>Inspect in Drive Proof Vault</span>
+            <span>&nearr;</span>
+          </a>
+        </article>
+
+        <!-- Project 06 -->
+        <article data-category="video" class="project-card spotlight-card rounded-3xl border border-white/10 p-6 flex flex-col justify-between">
+          <div>
+            <div class="rounded-2xl bg-gradient-to-br from-fuchsia-950 via-purple-900/50 to-obsidian border border-fuchsia-500/30 p-5 mb-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-fuchsia-300 mb-3">
+                <span>PROJECT 06</span>
+                <span>16S PAID SOCIAL AD</span>
+              </div>
+              <div class="font-display font-extrabold text-xl text-white">EcoStyle Fashion Commercial</div>
+              <div class="text-xs text-fuchsia-200/80 mt-1">High-Retention Meta &amp; Reels Ad</div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-cream mb-2">EcoStyle Fashion (16s Paid Social Ad)</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Fast-paced 16-second commercial cut with bold kinetic hooks, clean product framing, and direct-response CTA engineered for paid social conversion.
+            </p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/5 hover:bg-gold hover:text-obsidian border border-white/10 text-xs font-mono font-semibold text-goldLight transition-all">
+            <span>Watch in Drive Proof Vault</span>
+            <span>&nearr;</span>
+          </a>
+        </article>
+
+        <!-- Project 07 -->
+        <article data-category="video" class="project-card spotlight-card rounded-3xl border border-white/10 p-6 flex flex-col justify-between">
+          <div>
+            <div class="rounded-2xl bg-gradient-to-br from-sky-950 via-blue-900/50 to-obsidian border border-sky-400/30 p-5 mb-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-sky-300 mb-3">
+                <span>PROJECT 07</span>
+                <span>30S 3D VFX TEASER</span>
+              </div>
+              <div class="font-display font-extrabold text-xl text-white">YAARANA 2K26 Teaser</div>
+              <div class="text-xs text-sky-200/80 mt-1">Cinematic 3D Motion &amp; Event Promo</div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-cream mb-2">YAARANA 2K26 (30s 3D VFX Event Teaser)</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              High-energy 30-second event promo combining 3D visual effects, beat-synced transitions, and dramatic lighting reveals for flagship festival promotion.
+            </p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/5 hover:bg-gold hover:text-obsidian border border-white/10 text-xs font-mono font-semibold text-goldLight transition-all">
+            <span>Watch in Drive Proof Vault</span>
+            <span>&nearr;</span>
+          </a>
+        </article>
+
+        <!-- Project 08 -->
+        <article data-category="design" class="project-card spotlight-card rounded-3xl border border-white/10 p-6 flex flex-col justify-between">
+          <div>
+            <div class="rounded-2xl bg-gradient-to-br from-stone-900 via-neutral-800/70 to-obsidian border border-gold/35 p-5 mb-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-goldLight mb-3">
+                <span>PROJECT 08</span>
+                <span>30+ CREATIVES</span>
+              </div>
+              <div class="font-display font-extrabold text-xl text-white">Minimalist Poster &amp; Quote Series</div>
+              <div class="text-xs text-slate-300 mt-1">Editorial Typography &amp; Social Visuals</div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-cream mb-2">Minimalist Framed Poster &amp; Quote Series (30+ Creatives)</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Curated collection of 30+ high-contrast framed posters, leadership quote cards, and brand social assets crafted for executive thought leadership.
+            </p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/5 hover:bg-gold hover:text-obsidian border border-white/10 text-xs font-mono font-semibold text-goldLight transition-all">
+            <span>Inspect in Drive Proof Vault</span>
+            <span>&nearr;</span>
+          </a>
+        </article>
+
+        <!-- Project 09 -->
+        <article data-category="books" class="project-card spotlight-card rounded-3xl border border-white/10 p-6 flex flex-col justify-between">
+          <div>
+            <div class="rounded-2xl bg-gradient-to-br from-amber-900/50 via-stone-900 to-obsidian border border-gold/40 p-5 mb-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-gold mb-3">
+                <span>PROJECT 09</span>
+                <span>PUBLISHED AUTHOR</span>
+              </div>
+              <div class="font-display font-extrabold text-xl text-white">Two Published Books</div>
+              <div class="text-xs text-amber-200/80 mt-1">Mindset, Resilience &amp; Identity</div>
+            </div>
+            <h3 class="font-display font-bold text-lg text-cream mb-2">Published Books: &lsquo;Surpass Your Limits: Be a Man&rsquo; &amp; &lsquo;I Am Different&rsquo;</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Authored and published two motivational titles focused on personal discipline, self-belief, and carving an authentic path in life and career.
+            </p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/5 hover:bg-gold hover:text-obsidian border border-white/10 text-xs font-mono font-semibold text-goldLight transition-all">
+            <span>View Covers &amp; Excerpts</span>
+            <span>&nearr;</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4-STAGE EXECUTION TIMELINE & VERIFIED CERTIFICATIONS -->
+    <section id="credentials" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+      <!-- 4-Stage Process -->
+      <div class="mb-16">
+        <div class="font-mono text-xs uppercase tracking-[0.2em] text-gold mb-2">04 // WORKFLOW</div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-cream tracking-tight mb-8">
+          4-Stage Execution Blueprint
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="rounded-3xl bg-cream text-obsidian p-6 shadow-xl">
+            <span class="font-mono text-xs font-bold tracking-widest uppercase text-coral">STAGE 01</span>
+            <h3 class="font-display font-extrabold text-xl mt-2 mb-2">Audit &amp; Discovery</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              Clarify business goals, target audience psychology, brand positioning, and key KPIs before designing a single slide or ad frame.
+            </p>
+          </div>
+          <div class="rounded-3xl bg-cream text-obsidian p-6 shadow-xl">
+            <span class="font-mono text-xs font-bold tracking-widest uppercase text-coral">STAGE 02</span>
+            <h3 class="font-display font-extrabold text-xl mt-2 mb-2">Structure &amp; Script</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              Architect persuasive narrative arcs, high-retention video hooks, or structured HR &amp; AI workflow blueprints.
+            </p>
+          </div>
+          <div class="rounded-3xl bg-cream text-obsidian p-6 shadow-xl">
+            <span class="font-mono text-xs font-bold tracking-widest uppercase text-coral">STAGE 03</span>
+            <h3 class="font-display font-extrabold text-xl mt-2 mb-2">Precision Design</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              Execute executive decks, 3D VFX teasers, paid ad creatives, and brand systems with obsessive attention to typography and contrast.
+            </p>
+          </div>
+          <div class="rounded-3xl bg-cream text-obsidian p-6 shadow-xl">
+            <span class="font-mono text-xs font-bold tracking-widest uppercase text-coral">STAGE 04</span>
+            <h3 class="font-display font-extrabold text-xl mt-2 mb-2">Launch &amp; Scale</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              Deliver editable source files, launch campaigns, measure performance data, and iterate for compounding growth.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Verified Certifications Grid -->
+      <div>
+        <div class="font-mono text-xs uppercase tracking-[0.2em] text-gold mb-2">05 // VERIFIED CREDENTIALS</div>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-cream tracking-tight mb-8">
+          Certifications &amp; Specialized Training
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="p-5 rounded-2xl bg-surface border border-gold/25 flex items-start gap-3.5">
+            <span class="px-2.5 py-1 rounded-lg bg-gold/15 text-gold font-mono text-xs font-bold shrink-0">01</span>
+            <div>
+              <h3 class="font-display font-bold text-base text-cream">Google AI Certified</h3>
+              <p class="text-xs text-slate-400 mt-1">Applied Artificial Intelligence, Prompt Workflows &amp; Productivity Systems</p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-surface border border-gold/25 flex items-start gap-3.5">
+            <span class="px-2.5 py-1 rounded-lg bg-gold/15 text-gold font-mono text-xs font-bold shrink-0">02</span>
+            <div>
+              <h3 class="font-display font-bold text-base text-cream">HRCI Human Resource Associate</h3>
+              <p class="text-xs text-slate-400 mt-1">HR Certification Institute &mdash; Talent Operations &amp; People Management</p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-surface border border-gold/25 flex items-start gap-3.5">
+            <span class="px-2.5 py-1 rounded-lg bg-gold/15 text-gold font-mono text-xs font-bold shrink-0">03</span>
+            <div>
+              <h3 class="font-display font-bold text-base text-cream">NPTEL: AI in HRM &amp; Talent Acquisition</h3>
+              <p class="text-xs text-slate-400 mt-1">IIT / NPTEL &mdash; Data-Driven Recruitment &amp; HR Analytics</p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-surface border border-gold/25 flex items-start gap-3.5">
+            <span class="px-2.5 py-1 rounded-lg bg-gold/15 text-gold font-mono text-xs font-bold shrink-0">04</span>
+            <div>
+              <h3 class="font-display font-bold text-base text-cream">University of Illinois Digital Marketing</h3>
+              <p class="text-xs text-slate-400 mt-1">Digital Marketing Strategy, Brand Analytics &amp; Consumer Behavior</p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-surface border border-gold/25 flex items-start gap-3.5">
+            <span class="px-2.5 py-1 rounded-lg bg-gold/15 text-gold font-mono text-xs font-bold shrink-0">05</span>
+            <div>
+              <h3 class="font-display font-bold text-base text-cream">HubSpot Academy Certified</h3>
+              <p class="text-xs text-slate-400 mt-1">Inbound Marketing, Content Funnels &amp; Growth Execution</p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-surface border border-gold/25 flex items-start gap-3.5">
+            <span class="px-2.5 py-1 rounded-lg bg-gold/15 text-gold font-mono text-xs font-bold shrink-0">06</span>
+            <div>
+              <h3 class="font-display font-bold text-base text-cream">Internshala Certified</h3>
+              <p class="text-xs text-slate-400 mt-1">Business Communication, Presentation Design &amp; Digital Execution</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAR-FREE COLLABORATOR & MENTOR ENDORSEMENTS -->
+    <section class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+      <div class="mb-10">
+        <div class="font-mono text-xs uppercase tracking-[0.2em] text-gold mb-2">06 // ENDORSEMENTS</div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-cream tracking-tight">
+          Collaborator &amp; Mentor Feedback
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <blockquote class="rounded-3xl bg-surface border border-gold/25 p-6 sm:p-7 flex flex-col justify-between">
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed mb-6">
+            &ldquo;Umakanta turns complex research and strategy notes into boardroom-ready decks with remarkable speed and visual polish. Every slide feels intentional.&rdquo;
+          </p>
+          <footer class="border-t border-white/10 pt-4">
+            <div class="font-display font-bold text-sm text-cream">Corporate Strategy Mentor</div>
+            <div class="font-mono text-[11px] text-gold">Executive Presentation Review</div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="rounded-3xl bg-surface border border-gold/25 p-6 sm:p-7 flex flex-col justify-between">
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed mb-6">
+            &ldquo;His ability to coordinate outreach across 180+ organizations in under a week while maintaining clear communication sets a rare standard for execution.&rdquo;
+          </p>
+          <footer class="border-t border-white/10 pt-4">
+            <div class="font-display font-bold text-sm text-cream">Placement &amp; Industry Relations Lead</div>
+            <div class="font-mono text-[11px] text-gold">Campus Corporate Outreach</div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="rounded-3xl bg-surface border border-gold/25 p-6 sm:p-7 flex flex-col justify-between">
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed mb-6">
+            &ldquo;From paid social commercial edits to AI-assisted campaign workflows, UTHDIGIO consistently delivers clean brand visuals that convert.&rdquo;
+          </p>
+          <footer class="border-t border-white/10 pt-4">
+            <div class="font-display font-bold text-sm text-cream">Brand &amp; Growth Collaborator</div>
+            <div class="font-mono text-[11px] text-gold">Digital Campaign Partner</div>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CONTACT & INSTANT WHATSAPP PROJECT BRIEF BUILDER -->
+    <section id="contact" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- Left Direct Channels (5 cols) -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="font-mono text-xs uppercase tracking-[0.2em] text-gold">07 // START A PROJECT</div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-cream tracking-tight leading-tight">
+            Let&rsquo;s build your next <span class="text-gold">high-impact</span> asset.
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Available for executive pitch decks, paid ad campaigns, 3D VFX promos, AI workflow setups, and brand design retainers worldwide.
+          </p>
+
+          <div class="space-y-3 pt-2">
+            <a href="https://wa.me/917894901310" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-surface border border-gold/35 hover:border-gold transition-all">
+              <div>
+                <div class="font-mono text-[11px] text-gold">DIRECT WHATSAPP</div>
+                <div class="font-display font-bold text-base text-cream">+91 7894901310</div>
+              </div>
+              <span class="text-gold text-lg">&nearr;</span>
+            </a>
+
+            <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-surface border border-white/15 hover:border-gold/50 transition-all">
+              <div>
+                <div class="font-mono text-[11px] text-gold">GOOGLE DRIVE PROOF VAULT</div>
+                <div class="font-display font-bold text-base text-cream">30+ Decks, Ads &amp; Visuals</div>
+              </div>
+              <span class="text-gold text-lg">&nearr;</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/umakanta-naik-120462332" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-surface border border-white/15 hover:border-gold/50 transition-all">
+              <div>
+                <div class="font-mono text-[11px] text-gold">LINKEDIN NETWORK</div>
+                <div class="font-display font-bold text-base text-cream">Umakanta Naik</div>
+              </div>
+              <span class="text-gold text-lg">&nearr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Interactive WhatsApp Brief Generator Form (7 cols) -->
+        <div class="lg:col-span-7 rounded-3xl bg-surface border border-gold/30 p-6 sm:p-8 shadow-2xl">
+          <h3 class="font-display font-bold text-xl sm:text-2xl text-cream mb-1">Instant WhatsApp Project Brief</h3>
+          <p class="text-xs text-slate-400 mb-6">Fill in your project details below to launch a pre-formatted brief directly to Umakanta on WhatsApp.</p>
+
+          <form id="briefForm" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="clientName" class="block font-mono text-[11px] text-slate-300 uppercase mb-1.5">Your Name / Brand</label>
+                <input id="clientName" type="text" required placeholder="e.g., Arjun Mehta / NovaLabs" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-cream text-sm focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label for="serviceType" class="block font-mono text-[11px] text-slate-300 uppercase mb-1.5">Deliverable Needed</label>
+                <select id="serviceType" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-cream text-sm focus:outline-none focus:border-gold">
+                  <option value="Executive Pitch Deck (PPT / Gamma)">Executive Pitch Deck (PPT / Gamma)</option>
+                  <option value="Paid Social Video Ad / 3D VFX Teaser">Paid Social Video Ad / 3D VFX Teaser</option>
+                  <option value="AI Workflow & HR Automation">AI Workflow &amp; HR Automation</option>
+                  <option value="Digital Marketing Campaign">Digital Marketing Campaign</option>
+                  <option value="Brand Identity & Poster Series">Brand Identity &amp; Poster Series</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="timelineSelect" class="block font-mono text-[11px] text-slate-300 uppercase mb-1.5">Target Timeline</label>
+              <select id="timelineSelect" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-cream text-sm focus:outline-none focus:border-gold">
+                <option value="Express (48 - 72 Hours)">Express (48 &ndash; 72 Hours)</option>
+                <option value="Standard (1 Week)">Standard (1 Week)</option>
+                <option value="Monthly Retainer">Monthly Retainer</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="projectScope" class="block font-mono text-[11px] text-slate-300 uppercase mb-1.5">Project Goals &amp; Notes</label>
+              <textarea id="projectScope" rows="3" required placeholder="Briefly share your objective, slide count, or campaign goal..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-cream text-sm focus:outline-none focus:border-gold"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gold hover:bg-goldLight text-obsidian font-display font-extrabold text-sm sm:text-base shadow-xl shadow-gold/20 transition-all">
+              Send Project Brief via WhatsApp &rarr;
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 py-10 px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <span class="font-display font-extrabold text-base text-cream">UMAKANTA NAIK<span class="text-gold">.</span></span>
+        <span class="text-xs text-slate-400 ml-2">&copy; 2026 Professional Freelancer &bull; UTHDIGIO. Strategy, Design &amp; Growth Execution.</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-mono text-slate-400">
+        <button id="footerIntroBtn" type="button" class="hover:text-cyanaccent transition-colors">Play UD Intro</button>
+        <span>&bull;</span>
+        <a href="https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">Drive Vault</a>
+        <span>&bull;</span>
+        <a href="https://www.linkedin.com/in/umakanta-naik-120462332" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">LinkedIn</a>
+        <span>&bull;</span>
+        <a href="#home" class="hover:text-gold transition-colors">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript Engine (Zero Blocking Loaders) -->
+  <script>
+    (function () {
+      const DRIVE_VAULT_URL = 'https://drive.google.com/drive/folders/1NPzWrTjDJru-5pRCTD_fFepcbMD6G6aX';
+
+      // 1. Toast Notification Helper
+      const toastBanner = document.getElementById('toastBanner');
+      const toastText = document.getElementById('toastText');
+      let toastTimer = null;
+
+      function showToast(message) {
+        if (!toastBanner || !toastText) return;
+        toastText.textContent = message;
+        toastBanner.classList.remove('hidden');
+        toastBanner.classList.add('flex');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastBanner.classList.add('hidden');
+          toastBanner.classList.remove('flex');
+        }, 2800);
+      }
+
+      // 2. Copy Drive Vault URL (iFrame-safe fallback)
+      const copyVaultBtn = document.getElementById('copyVaultBtn');
+      if (copyVaultBtn) {
+        copyVaultBtn.addEventListener('click', () => {
+          const tempInput = document.createElement('input');
+          tempInput.value = DRIVE_VAULT_URL;
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          try {
+            document.execCommand('copy');
+            showToast('Google Drive 30+ Proof Vault URL copied!');
+          } catch (err) {
+            showToast('Drive Vault ready: tap Google Drive button to open.');
+          }
+          document.body.removeChild(tempInput);
+        });
+      }
+
+      // 3. Mobile Drawer Navigation
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function closeDrawer() {
+        if (mobileDrawer) mobileDrawer.classList.add('hidden');
+      }
+
+      if (mobileMenuBtn && mobileDrawer) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileDrawer.classList.toggle('hidden');
+        });
+      }
+      mobileNavLinks.forEach((link) => link.addEventListener('click', closeDrawer));
+
+      // 4. Live Role Typewriter Effect
+      const typewriterEl = document.getElementById('typewriterText');
+      const roles = [
+        'HR & AI Workflow Specialist',
+        'Executive Pitch Deck Designer',
+        'Digital Marketing Consultant',
+        'Brand & Video Ad Creator',
+        'Published Author'
+      ];
+      let roleIdx = 0;
+      let charIdx = roles[0].length;
+      let isDeleting = true;
+
+      function tickTypewriter() {
+        if (!typewriterEl) return;
+        const current = roles[roleIdx];
+        if (isDeleting) {
+          charIdx--;
+          typewriterEl.textContent = current.substring(0, charIdx);
+          if (charIdx === 0) {
+            isDeleting = false;
+            roleIdx = (roleIdx + 1) % roles.length;
+            setTimeout(tickTypewriter, 350);
+            return;
+          }
+          setTimeout(tickTypewriter, 38);
+        } else {
+          charIdx++;
+          typewriterEl.textContent = current.substring(0, charIdx);
+          if (charIdx === current.length) {
+            isDeleting = true;
+            setTimeout(tickTypewriter, 1900);
+            return;
+          }
+          setTimeout(tickTypewriter, 62);
+        }
+      }
+      setTimeout(tickTypewriter, 1800);
+
+      // 5. Interactive Hero 3D Display Console Tabs & Tilt
+      const consoleTabBtns = document.querySelectorAll('.console-tab-btn');
+      const consoleScreenBody = document.getElementById('consoleScreenBody');
+      const heroConsoleCard = document.getElementById('heroConsoleCard');
+
+      const consoleViews = {
+        decks: {
+          tag: 'DECK ARCHIVE // 30+ DELIVERED',
+          badge: '16:9 HD',
+          title: 'Executive Strategy & Investor Pitch Decks',
+          desc: 'High-impact presentations crafted in PowerPoint & Gamma—including <span class="text-goldLight font-medium">Eastern Green Growth (VBYLD 2027)</span>, <span class="text-goldLight font-medium">The Samsung Saga</span>, and <span class="text-goldLight font-medium">AI & Sustainability</span>.',
+          foot: '✓ Ready in Google Drive Vault'
+        },
+        vfx: {
+          tag: 'MOTION & ADS // HIGH RETENTION',
+          badge: '1080P 60FPS',
+          title: 'Paid Social Commercials & 3D VFX Teasers',
+          desc: 'Scroll-stopping ad edits and 3D visual promos—featuring <span class="text-goldLight font-medium">EcoStyle Fashion (16s Ad)</span>, <span class="text-goldLight font-medium">YAARANA 2K26 (30s 3D VFX Teaser)</span>, and 30+ brand visuals.',
+          foot: '✓ Meta, Reels & YouTube Ready'
+        },
+        hrai: {
+          tag: 'CORPORATE & AI // SYSTEMS',
+          badge: 'CERTIFIED',
+          title: 'HR Strategy, AI Workflows & Authorship',
+          desc: 'Combining <span class="text-goldLight font-medium">Tata Steel HR Internship</span> research, <span class="text-goldLight font-medium">Google AI & HRCI</span> credentials, 180+ company outreach, and two published books.',
+          foot: '✓ Scalable Operations & Growth'
+        }
+      };
+
+      consoleTabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-console-tab');
+          const data = consoleViews[key];
+          if (!data || !consoleScreenBody) return;
+
+          consoleTabBtns.forEach((b) => {
+            b.classList.remove('bg-gold', 'text-obsidian', 'font-bold');
+            b.classList.add('text-slate-300', 'font-semibold');
+          });
+          btn.classList.add('bg-gold', 'text-obsidian', 'font-bold');
+          btn.classList.remove('text-slate-300', 'font-semibold');
+
+          consoleScreenBody.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] text-gold uppercase tracking-wider">${data.tag}</span>
+              <span class="font-mono text-[11px] text-slate-400">${data.badge}</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-cream">${data.title}</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">${data.desc}</p>
+            <div class="pt-1 flex items-center justify-between text-[11px] font-mono">
+              <span class="text-emerald-400">${data.foot}</span>
+              <a href="#projects" class="text-gold hover:underline">Explore All &rarr;</a>
+            </div>
+          `;
+        });
+      });
+
+      if (heroConsoleCard) {
+        heroConsoleCard.addEventListener('mousemove', (e) => {
+          const rect = heroConsoleCard.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          heroConsoleCard.style.transform = `rotateY(${x * 7}deg) rotateX(${-y * 7}deg)`;
+        });
+        heroConsoleCard.addEventListener('mouseleave', () => {
+          heroConsoleCard.style.transform = 'rotateY(0deg) rotateX(0deg)';
+        });
+      }
+
+      // 6. Project Category Filtering
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+          filterBtns.forEach((b) => {
+            b.classList.remove('bg-gold', 'text-obsidian', 'font-bold');
+            b.classList.add('bg-surfaceAlt', 'text-slate-300', 'font-semibold');
+          });
+          btn.classList.add('bg-gold', 'text-obsidian', 'font-bold');
+          btn.classList.remove('bg-surfaceAlt', 'text-slate-300', 'font-semibold');
+
+          projectCards.forEach((card) => {
+            const cat = card.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 7. Spotlight Glow Cursor Tracking on Cards
+      document.querySelectorAll('.spotlight-card').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+        });
+      });
+
+      // 8. Auto-Scroll "Video Reel" Mode (For Screen Recording on Phone/PC)
+      const startReelBtn = document.getElementById('startReelBtn');
+      const stopReelPill = document.getElementById('stopReelPill');
+      const mainHeader = document.getElementById('mainHeader');
+      let reelRaf = null;
+      let isReeling = false;
+
+      function stopVideoReel() {
+        isReeling = false;
+        if (reelRaf) cancelAnimationFrame(reelRaf);
+        if (stopReelPill) {
+          stopReelPill.classList.add('hidden');
+          stopReelPill.classList.remove('flex');
+        }
+        if (mainHeader) mainHeader.style.transform = 'translateY(0)';
+      }
+
+      function stepVideoReel() {
+        if (!isReeling) return;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        if (window.scrollY >= maxScroll - 2) {
+          stopVideoReel();
+          showToast('Video Reel demo completed.');
+          return;
+        }
+        window.scrollBy(0, 1.35);
+        reelRaf = requestAnimationFrame(stepVideoReel);
+      }
+
+      if (startReelBtn) {
+        startReelBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'instant' });
+          isReeling = true;
+          if (mainHeader) mainHeader.style.transform = 'translateY(-100%)';
+          if (stopReelPill) {
+            stopReelPill.classList.remove('hidden');
+            stopReelPill.classList.add('flex');
+          }
+          showToast('Video Reel mode active — start screen recording!');
+          reelRaf = requestAnimationFrame(stepVideoReel);
+        });
+      }
+
+      if (stopReelPill) stopReelPill.addEventListener('click', stopVideoReel);
+      window.addEventListener('wheel', () => { if (isReeling) stopVideoReel(); }, { passive: true });
+      window.addEventListener('touchstart', (e) => {
+        if (isReeling && e.target !== stopReelPill && !stopReelPill.contains(e.target)) {
+          stopVideoReel();
+        }
+      }, { passive: true });
+
+      // 9. Optional UD Energy Intro Modal (User-Triggered Only — Never Blocks Initial Load)
+      const udIntroModal = document.getElementById('udIntroModal');
+      const openIntroBtn = document.getElementById('openIntroBtn');
+      const mobileIntroBtn = document.getElementById('mobileIntroBtn');
+      const footerIntroBtn = document.getElementById('footerIntroBtn');
+      const closeIntroModalBtn = document.getElementById('closeIntroModalBtn');
+      const introCanvas = document.getElementById('introEnergyCanvas');
+      let introRaf = null;
+      let introRunning = false;
+
+      function startIntroCanvas() {
+        if (!introCanvas) return;
+        const ctx = introCanvas.getContext('2d');
+        let w = (introCanvas.width = window.innerWidth);
+        let h = (introCanvas.height = window.innerHeight);
+
+        const sparks = Array.from({ length: 36 }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vy: -(Math.random() * 1.2 + 0.4),
+          size: Math.random() * 2.2 + 1
+        }));
+        let phase = 0;
+
+        function drawFrame() {
+          if (!introRunning) return;
+          if (introCanvas.width !== window.innerWidth || introCanvas.height !== window.innerHeight) {
+            w = introCanvas.width = window.innerWidth;
+            h = introCanvas.height = window.innerHeight;
+          }
+          ctx.clearRect(0, 0, w, h);
+          phase += 0.035;
+
+          for (let b = 0; b < 3; b++) {
+            ctx.beginPath();
+            const baseY = h * (0.42 + b * 0.05);
+            ctx.moveTo(0, baseY);
+            for (let x = 0; x <= w; x += 32) {
+              ctx.lineTo(x, baseY + Math.sin(x * 0.005 + phase + b * 1.3) * 26);
+            }
+            ctx.strokeStyle = b === 1 ? 'rgba(56, 189, 248, 0.28)' : 'rgba(37, 99, 235, 0.2)';
+            ctx.lineWidth = 20;
+            ctx.stroke();
+          }
+
+          sparks.forEach((s) => {
+            s.y += s.vy;
+            if (s.y < -10) {
+              s.y = h + 10;
+              s.x = Math.random() * w;
+            }
+            ctx.fillStyle = 'rgba(251, 191, 36, 0.85)';
+            ctx.beginPath();
+            ctx.arc(s.x, s.y, s.size, 0, Math.PI * 2);
+            ctx.fill();
+          });
+
+          introRaf = requestAnimationFrame(drawFrame);
+        }
+
+        introRunning = true;
+        introRaf = requestAnimationFrame(drawFrame);
+      }
+
+      function openIntroModal() {
+        closeDrawer();
+        if (!udIntroModal) return;
+        udIntroModal.classList.remove('hidden');
+        udIntroModal.classList.add('flex');
+        startIntroCanvas();
+      }
+
+      function closeIntroModal() {
+        introRunning = false;
+        if (introRaf) cancelAnimationFrame(introRaf);
+        if (!udIntroModal) return;
+        udIntroModal.classList.add('hidden');
+        udIntroModal.classList.remove('flex');
+      }
+
+      if (openIntroBtn) openIntroBtn.addEventListener('click', openIntroModal);
+      if (mobileIntroBtn) mobileIntroBtn.addEventListener('click', openIntroModal);
+      if (footerIntroBtn) footerIntroBtn.addEventListener('click', openIntroModal);
+      if (closeIntroModalBtn) closeIntroModalBtn.addEventListener('click', closeIntroModal);
+
+      // 10. WhatsApp Project Brief Form Handler
+      const briefForm = document.getElementById('briefForm');
+      if (briefForm) {
+        briefForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('clientName').value.trim();
+          const service = document.getElementById('serviceType').value;
+          const timeline = document.getElementById('timelineSelect').value;
+          const scope = document.getElementById('projectScope').value.trim();
+
+          const msg =
+            `Hi Umakanta (Professional Freelancer • UTHDIGIO),\n\n` +
+            `*Name / Brand:* ${name}\n` +
+            `*Deliverable:* ${service}\n` +
+            `*Timeline:* ${timeline}\n` +
+            `*Project Brief:* ${scope}`;
+
+          window.open(`https://wa.me/917894901310?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      // 11. Subtle Ambient Splash Cursor Trail
+      const splashCanvas = document.getElementById('splashCanvas');
+      if (splashCanvas && window.matchMedia('(pointer: fine)').matches) {
+        const sCtx = splashCanvas.getContext('2d');
+        let sw = (splashCanvas.width = window.innerWidth);
+        let sh = (splashCanvas.height = window.innerHeight);
+        const trail = [];
+
+        window.addEventListener('resize', () => {
+          sw = splashCanvas.width = window.innerWidth;
+          sh = splashCanvas.height = window.innerHeight;
+        });
+
+        window.addEventListener('mousemove', (e) => {
+          trail.push({ x: e.clientX, y: e.clientY, r: 10, a: 0.35 });
+          if (trail.length > 18) trail.shift();
+        });
+
+        function renderTrail() {
+          sCtx.clearRect(0, 0, sw, sh);
+          for (let i = 0; i < trail.length; i++) {
+            const p = trail[i];
+            p.r += 0.6;
+            p.a *= 0.9;
+            sCtx.beginPath();
+            sCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            sCtx.fillStyle = `rgba(229, 184, 75, ${p.a})`;
+            sCtx.fill();
+          }
+          requestAnimationFrame(renderTrail);
+        }
+        requestAnimationFrame(renderTrail);
+      }
+    })();
+  </script>
+</body>
+</html>
